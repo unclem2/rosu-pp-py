@@ -221,7 +221,7 @@ dependencies = [
 [[package]]
 name = "rosu-pp"
 version = "4.0.1"
-source = "git+https://github.com/unclem2/rosu-pp#cf603b48e82146be18f461d1dc7eeec37e875cf5"
+source = "git+https://github.com/unclem2/rosu-pp#2f157690b4f16df3d98a3c7b82cf73182bc46950"
 dependencies = [
  "divan",
  "rosu-map",
